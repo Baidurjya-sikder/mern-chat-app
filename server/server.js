@@ -64,9 +64,7 @@ app.use("/api/messages", messageRouter);
 
 //Connect to MongoDB
 
-connectDB()
-.then(() => console.log("DB Connected"))
-.catch(err => console.error(err));
+await connectDB();
 
 
 if(process.env.NODE_ENV !== "production"){
